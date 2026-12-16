@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ערן רגב | אימוני כוח לגיל 60+</title>
+<meta name="description" content="אימוני כוח אישיים לגיל 60 ומעלה, אחד על אחד, בבית. כוח, יציבות ותנועה.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#16181B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#16181B; --s1:#1F2226; --s2:#282C31; --line:#353A40;
+  --tx:#F2F3F5; --tx2:#A9AFB6; --tx3:#7C838B;
+  --cu:#D9A06F; --cu-fill:#B5713F; --cu-dim:rgba(217,160,111,.14);
+  --on-cu:#1B1D20; --glass:rgba(22,24,27,.9);
+  --r:20px; --r-sm:12px; --pill:999px;
+  --font:"Assistant", system-ui, -apple-system, sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important;animation:none !important}}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:var(--font);font-size:1.12rem;line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:88px}
+@media (min-width:861px){body{padding-bottom:0}}
+a{color:var(--cu)}
+:focus-visible{outline:3px solid var(--cu);outline-offset:3px;border-radius:10px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.12}
+h3{font-size:1.25rem;font-weight:700}
+p{margin:0 0 14px}
+.mut{color:var(--tx2)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:700;letter-spacing:.06em;color:var(--cu);background:var(--cu-dim);border-radius:var(--pill);padding:5px 14px;margin-bottom:18px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--cu)}
+section{padding:96px 0}
+@media (max-width:760px){section{padding:64px 0}.wrap{padding:0 18px}}
+.draft{background:#3A3320;color:#E9D9A6;text-align:center;font-size:.88rem;padding:8px 16px}
+.demo{display:inline-block;font-size:.72rem;font-weight:700;color:#E9D9A6;background:#3A3320;border:1px dashed #8C7A3E;border-radius:6px;padding:1px 8px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:var(--pill);font:700 1.08rem var(--font);text-decoration:none;border:0;cursor:pointer;transition:background .15s,transform .15s}
+.btn:active{transform:scale(.98)}
+.btn-p{background:var(--cu);color:var(--on-cu)}
+.btn-p:hover{filter:brightness(1.08)}
+.btn-s{background:var(--s2);color:var(--tx);border:1px solid var(--line)}
+.btn-s:hover{background:var(--line)}
+.btn-sm{min-height:44px;padding:0 20px;font-size:.98rem}
+.btn svg{width:18px;height:18px}
+
+/* app bar */
+.bar{position:sticky;top:0;z-index:10;background:var(--glass);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{font-weight:800;font-size:1.22rem;line-height:1;text-decoration:none;color:var(--tx);display:flex;align-items:center;gap:10px}
+.logo b{width:34px;height:34px;border-radius:10px;background:var(--cu);color:var(--on-cu);display:grid;place-items:center;font-size:1.05rem;font-weight:800}
+.logo small{display:block;font-weight:600;font-size:.68rem;color:var(--tx3);letter-spacing:.04em;margin-top:3px}
+.bar nav{display:flex;gap:6px}
+.bar nav a{color:var(--tx2);text-decoration:none;font-weight:600;font-size:.98rem;padding:8px 14px;border-radius:var(--pill)}
+.bar nav a:hover{color:var(--tx);background:var(--s2)}
+@media (max-width:900px){.bar nav{display:none}}
+
+/* hero */
+.hero{padding:72px 0 88px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,6.4vw,4.4rem);line-height:1.04}
+.hero h1 em{font-style:normal;color:var(--cu)}
+.hero .lead{font-size:1.25rem;color:var(--tx2);margin:22px 0 30px;max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.micro{font-size:.92rem;color:var(--tx3);margin-top:14px}
+@media (max-width:860px){.hero{padding:44px 0 56px}.hero-grid{grid-template-columns:1fr;gap:40px}}
+
+/* phone */
+.phone{width:min(330px,100%);margin:0 auto;background:#0E0F11;border:1px solid #3F454C;border-radius:42px;padding:12px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.screen{background:var(--s1);border-radius:32px;padding:18px 16px 20px;min-height:540px;display:flex;flex-direction:column;gap:14px}
+.notch{width:96px;height:22px;background:#0E0F11;border-radius:var(--pill);margin:0 auto 4px}
+.s-head{display:flex;justify-content:space-between;align-items:center}
+.s-head b{font-size:1.05rem}
+.s-head span{font-size:.78rem;color:var(--tx3)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.week div{text-align:center;font-size:.7rem;color:var(--tx3)}
+.dot{width:30px;height:30px;border-radius:50%;margin:0 auto 4px;display:grid;place-items:center;border:1.5px solid var(--line);color:var(--tx3);font-weight:700;font-size:.78rem}
+.dot.on{background:var(--cu);border-color:var(--cu);color:var(--on-cu)}
+.dot.now{border-color:var(--cu);color:var(--cu)}
+.tile{background:var(--s2);border:1px solid var(--line);border-radius:16px;padding:14px}
+.tile small{display:block;color:var(--tx3);font-size:.74rem;font-weight:700;letter-spacing:.05em;margin-bottom:6px}
+.tile b{font-size:1rem}
+.ex{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:.92rem}
+.ex:first-of-type{border-top:0}
+.ck{width:20px;height:20px;border-radius:6px;border:1.5px solid var(--line);flex:none;display:grid;place-items:center}
+.ck.on{background:var(--cu);border-color:var(--cu)}
+.ck.on::after{content:"";width:9px;height:5px;border:2px solid var(--on-cu);border-top:0;border-inline-end:0;transform:rotate(-45deg) translateY(-1px)}
+.ex span{margin-inline-start:auto;color:var(--tx3);font-size:.8rem}
+.msg{background:var(--cu-dim);border-radius:16px 16px 4px 16px;padding:11px 13px;font-size:.9rem}
+.msg small{display:block;color:var(--cu);font-weight:700;font-size:.74rem;margin-bottom:2px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stat{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.stat b{display:block;font-size:clamp(2rem,5vw,3rem);font-weight:800;line-height:1;letter-spacing:-.03em}
+.stat span{color:var(--tx2);font-size:.98rem}
+.note{font-size:.9rem;color:var(--tx3);margin-top:14px}
+@media (max-width:640px){.stats{grid-template-columns:1fr}}
+
+/* segmented */
+.seg{display:inline-flex;background:var(--s1);border:1px solid var(--line);border-radius:var(--pill);padding:5px;margin:24px 0 28px}
+.seg button{min-height:46px;padding:0 26px;border:0;border-radius:var(--pill);background:transparent;color:var(--tx2);font:700 1.05rem var(--font);cursor:pointer}
+.seg button[aria-selected="true"]{background:var(--cu);color:var(--on-cu)}
+.panel{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.panel[hidden]{display:none}
+.panel h3{font-size:1.7rem;font-weight:800;margin-bottom:14px}
+.panel ul{margin:0 0 22px;padding:0;list-style:none}
+.panel li{display:flex;gap:12px;padding:10px 0;border-top:1px solid var(--line);color:var(--tx2)}
+.panel li:first-child{border-top:0}
+.panel li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cu);margin-top:.62em;flex:none}
+.ph{aspect-ratio:4/3;border-radius:16px;background:var(--s2);border:1px dashed #4A5057;display:grid;place-items:center;color:var(--tx3);font-size:.92rem;text-align:center;padding:16px}
+@media (max-width:760px){.panel{grid-template-columns:1fr;padding:22px}}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:36px}
+.b{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,transform .2s}
+.b:hover{border-color:#4E555D;transform:translateY(-2px)}
+.b.w3{grid-column:span 3}.b.w2{grid-column:span 2}.b.w4{grid-column:span 4}
+.ic{width:44px;height:44px;border-radius:12px;background:var(--cu-dim);color:var(--cu);display:grid;place-items:center;margin-bottom:4px}
+.ic svg{width:22px;height:22px}
+.b p{color:var(--tx2);margin:0}
+.track{display:grid;grid-template-columns:repeat(14,1fr);gap:6px;margin-top:10px}
+.track i{aspect-ratio:1;border-radius:8px;background:var(--s2);border:1px solid var(--line)}
+.track i.on{background:var(--cu);border-color:var(--cu)}
+.track i.skip{border-style:dashed}
+@media (max-width:860px){.bento{grid-template-columns:1fr}.b.w3,.b.w2,.b.w4{grid-column:auto}}
+
+/* plan */
+.plan{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.card.hi{border-color:var(--cu)}
+.price{font-size:3rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+.price small{font-size:1rem;font-weight:600;color:var(--tx2);letter-spacing:0}
+.list{margin:22px 0;padding:0;list-style:none}
+.list li{display:flex;gap:12px;padding:9px 0;color:var(--tx2)}
+.list li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--cu-dim);flex:none;margin-top:.3em;background-image:radial-gradient(circle,var(--cu) 3px,transparent 4px)}
+.research .q{font-size:1.5rem;font-weight:800;line-height:1.2;margin:8px 0 18px}
+.meter{height:12px;border-radius:var(--pill);background:var(--s2);position:relative;margin:26px 0 8px}
+.meter i{position:absolute;inset-block:0;right:30%;width:20%;border-radius:var(--pill);background:var(--cu)}
+.scale{display:flex;justify-content:space-between;font-size:.78rem;color:var(--tx3);direction:ltr}
+@media (max-width:860px){.plan{grid-template-columns:1fr}}
+
+/* band */
+.band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--s1);text-align:center;padding:88px 0}
+.band p{font-size:clamp(1.8rem,5vw,3.2rem);font-weight:800;line-height:1.18;letter-spacing:-.02em;margin:0}
+.band span{color:var(--cu)}
+
+/* form */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+form{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:30px}
+label{display:block;font-weight:700;font-size:.98rem;margin-bottom:8px}
+input{width:100%;min-height:56px;padding:0 16px;margin-bottom:18px;border:1.5px solid var(--line);border-radius:var(--r-sm);font:inherit;font-size:1.05rem;color:var(--tx);background:var(--bg)}
+input:focus{outline:none;border-color:var(--cu)}
+form .btn{width:100%}
+.steps{margin:26px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;padding:12px 0;color:var(--tx2)}
+.steps li::before{content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--s2);border:1px solid var(--line);color:var(--cu);font-weight:800;display:grid;place-items:center;flex:none;font-size:.9rem}
+@media (max-width:860px){.contact{grid-template-columns:1fr;gap:28px}}
+
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx3);font-size:.92rem}
+
+/* sticky mobile action */
+.dock{position:fixed;inset-inline:0;bottom:0;z-index:20;background:var(--glass);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:12px 18px calc(12px + env(safe-area-inset-bottom))}
+.dock .btn{width:100%}
+@media (min-width:861px){.dock{display:none}}
+
+/* ===== colour versions ===== */
+/* accent only, graphite stays */
+[data-theme="teal"]{--cu:#5EC9B8;--cu-fill:#2F8F84;--cu-dim:rgba(94,201,184,.14)}
+[data-theme="blue"]{--cu:#7FB2FF;--cu-fill:#3D6FCC;--cu-dim:rgba(127,178,255,.15)}
+[data-theme="lime"]{--cu:#C9E265;--cu-fill:#8FA83A;--cu-dim:rgba(201,226,101,.13)}
+/* whole palette */
+[data-theme="navy"]{--bg:#0B1220;--s1:#111A2E;--s2:#18233B;--line:#27344F;--tx:#EEF3FB;--tx2:#A6B4CB;--tx3:#7587A4;--cu:#5CC8FF;--cu-fill:#2A8FC7;--cu-dim:rgba(92,200,255,.14);--on-cu:#06121F;--glass:rgba(11,18,32,.9)}
+[data-theme="light"]{--bg:#F5F6FA;--s1:#FFFFFF;--s2:#ECEEF5;--line:#DADEEA;--tx:#14172B;--tx2:#4D5470;--tx3:#737A95;--cu:#4338CA;--cu-fill:#4338CA;--cu-dim:rgba(67,56,202,.09);--on-cu:#FFFFFF;--glass:rgba(245,246,250,.92)}
+[data-theme="light"] .draft{background:#FFF4D6;color:#6B5310}
+[data-theme="light"] .demo{background:#FFF4D6;color:#6B5310;border-color:#C9A23A}
+[data-theme="light"] .phone{box-shadow:0 30px 70px rgba(20,23,43,.18)}
+[data-theme="light"] .ph{border-color:#C3C9DA}
+
+.switch{position:sticky;top:0;z-index:30;background:var(--s1);border-bottom:1px solid var(--line)}
+.switch .wrap{display:flex;align-items:center;gap:10px;height:58px;overflow-x:auto;scrollbar-width:none}
+.switch .wrap::-webkit-scrollbar{display:none}
+.switch b{font-size:.9rem;white-space:nowrap;color:var(--tx2)}
+.switch i{width:1px;height:24px;background:var(--line);flex:none}
+.sw{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px 0 12px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--tx);font:600 .92rem var(--font);cursor:pointer;white-space:nowrap}
+.sw[aria-pressed="true"]{border-color:var(--cu);background:var(--cu-dim)}
+.sw u{width:16px;height:16px;border-radius:50%;border:1px solid rgba(128,128,128,.5);text-decoration:none;flex:none}
+
+/* ===== added for the full site ===== */
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:#E9D9A6;background:#3A3320;border:1px dashed #8C7A3E;border-radius:6px;padding:1px 8px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+@media (max-width:980px){.grid4{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){.grid3{grid-template-columns:1fr}}
+@media (max-width:560px){.grid4{grid-template-columns:1fr}}
+.b .tag,.b .soon{align-self:flex-start}
+.soon{display:inline-block;font-size:.78rem;font-weight:700;color:var(--cu);background:var(--cu-dim);border-radius:var(--pill);padding:3px 12px}
+.kit{padding:0;overflow:hidden}
+.kit .ph{aspect-ratio:16/10;border-radius:0;border:0;border-bottom:1px dashed #4A5057}
+.kit .in{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.kit ul{margin:0;padding:0;list-style:none}
+.kit li{padding:8px 0;border-top:1px solid var(--line);color:var(--tx2);font-size:1rem}
+.topic{display:flex;flex-direction:column;gap:10px}
+.chip{align-self:flex-start;font-size:.78rem;font-weight:700;color:var(--tx);background:var(--s2);border:1px solid var(--line);border-radius:var(--pill);padding:3px 12px}
+.bl{margin-top:28px;border-top:1px solid var(--line);max-width:860px}
+.bl>div{display:grid;grid-template-columns:52px 1fr;gap:14px;padding:22px 0;border-bottom:1px solid var(--line)}
+.bl span{font-weight:800;font-size:1.6rem;color:var(--cu);line-height:1.2}
+.bl b{display:block;font-size:1.3rem;font-weight:800;margin-bottom:4px}
+.bl p{margin:0;color:var(--tx2)}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.about .ph{aspect-ratio:1/1}
+.about p{color:var(--tx2)}
+@media (max-width:860px){.about{grid-template-columns:1fr;gap:28px}.about .ph{aspect-ratio:4/3}}
+.empty{background:var(--s1);border:1px dashed #4A5057;border-radius:var(--r);padding:26px;color:var(--tx3);display:flex;flex-direction:column;gap:10px}
+.metric{margin-top:16px;background:var(--s1);border:1px solid var(--cu);border-radius:var(--r);padding:28px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.metric b{font-size:3.2rem;font-weight:800;color:var(--cu);line-height:1}
+.metric p{margin:0;max-width:560px;color:var(--tx2)}
+.metric strong{color:var(--tx)}
+.promise{margin-top:16px;background:var(--s1);border:1px solid var(--line);border-inline-start:4px solid var(--cu);border-radius:var(--r);padding:26px 28px}
+.promise p{margin:0 0 10px;color:var(--tx2)}
+.promise p:last-child{margin:0}
+.promise strong{color:var(--tx)}
+.faq{max-width:820px;margin-top:28px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 0 20px 44px;font-weight:700;font-size:1.15rem;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;left:6px;top:14px;font-size:1.6rem;font-weight:400;color:var(--cu)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--tx2);margin:0;padding:0 0 20px}
+.phx{background:#3A3320;border:1px dashed #8C7A3E;border-radius:4px;padding:0 6px;color:#E9D9A6;white-space:nowrap}
+select,textarea{width:100%;min-height:56px;padding:12px 16px;margin-bottom:18px;border:1.5px solid var(--line);border-radius:var(--r-sm);font:inherit;font-size:1.05rem;color:var(--tx);background:var(--bg)}
+textarea{min-height:104px;resize:vertical}
+select:focus,textarea:focus{outline:none;border-color:var(--cu)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:520px){.row2{grid-template-columns:1fr}}
+fieldset{border:0;padding:0;margin:0 0 18px}
+legend{font-weight:700;font-size:.98rem;margin-bottom:8px;padding:0}
+.radios{display:flex;gap:22px;flex-wrap:wrap}
+.radios label{display:flex;gap:8px;align-items:center;font-weight:400;margin:0;min-height:44px}
+.radios input{width:20px;height:20px;min-height:0;margin:0;accent-color:var(--cu)}
+.hint{font-size:.9rem;color:var(--tx3);margin:-10px 0 18px}
+.fine{font-size:.9rem;color:var(--tx3);margin:14px 0 0}
+.skip{position:absolute;right:16px;top:-60px;background:var(--cu);color:var(--on-cu);padding:10px 16px;border-radius:10px;z-index:50;text-decoration:none;font-weight:700}
+.skip:focus{top:12px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+section,[id]{scroll-margin-top:92px}
+.empty .tag{align-self:flex-start}
+
+.sheet{background:#F2F3F5;color:#1B1D20;border-radius:var(--r);padding:28px;max-width:400px;margin:0 auto;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.sheet small{display:block;font-weight:700;color:#7A4A22;font-size:.95rem;margin-bottom:6px}
+.sheet b.t{display:block;font-size:1.7rem;font-weight:800;line-height:1.2;margin-bottom:16px}
+.sheet ol{margin:0;padding:0;list-style:none;counter-reset:s}
+.sheet li{counter-increment:s;padding:14px 0;border-top:1px solid #D5D9DE;font-size:1.25rem;font-weight:700;line-height:1.35}
+.sheet li::before{content:counter(s) ". "}
+.sheet li span{display:block;font-weight:400;font-size:1.05rem;color:#4A5057}
+.sheet p{margin:14px 0 0;padding-top:14px;border-top:1px solid #D5D9DE;font-size:1.05rem;color:#4A5057}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.two .card h3{margin-bottom:14px}
+@media (max-width:860px){.two{grid-template-columns:1fr}}
+.other{margin-top:22px;color:var(--tx3);font-size:.98rem}
+.other a{color:var(--cu);font-weight:700}
+
+/* ===== accessibility fixes, 16.12.2026 ===== */
+:root{--tx3:#939AA2;--field:#737A82}
+html{scroll-padding-top:92px;scroll-padding-bottom:110px}
+input,select,textarea{border-color:var(--field)}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--cu);outline-offset:2px;border-color:var(--cu)}
+.btn-s{border-color:var(--field)}
+.track i,.dot,.ck{border-color:var(--field)}
+.track i.on,.dot.on,.ck.on,.dot.now{border-color:var(--cu)}
+.ph,.empty{border-color:var(--field)}
+.logo small{font-size:.8rem;letter-spacing:.02em}
+.tag,.demo,.chip,.soon{font-size:.82rem}
+.scale,.week div{font-size:.82rem}
+.micro,.note,.hint,.fine,footer{font-size:.95rem}
+.faq summary::after{speak:never}
+
+/* ===== images and motion, 16.12.2026 ===== */
+.shot{margin:28px 0 0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:var(--s1)}
+.shot img,.kimg img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:700px){.shot{aspect-ratio:4/3}}
+.kimg{aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--line);background:var(--s2)}
+.ai{font-size:.9rem;color:var(--tx3);margin:10px 0 0}
+#progress{position:fixed;top:0;inset-inline:0;height:3px;z-index:60;background:var(--cu);transform:scaleX(0);transform-origin:right center;pointer-events:none}
+.hero-grid>div:last-child{position:relative}
+.hero-grid>div:last-child::before{content:"";position:absolute;inset:8% 10% 22%;background:radial-gradient(closest-side,rgba(217,160,111,.28),transparent);filter:blur(30px);z-index:-1;animation:glow 7s ease-in-out infinite}
+.phone{animation:float 7s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.js .shot img,.js .kimg img{transform:scale(1.08);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.js .in.shot img,.js .in .kimg img,.js .in.kit .kimg img{transform:scale(1)}
+.js .track i.on{background:var(--s2);border-color:var(--field)}
+.js .track.in i.on{animation:fill .45s forwards;animation-delay:calc(var(--n)*90ms)}
+@keyframes fill{to{background:var(--cu);border-color:var(--cu)}}
+.js .meter i{transform:scaleX(0);transform-origin:center;transition:transform 1s .2s cubic-bezier(.2,.7,.2,1)}
+.js .in .meter i,.js .meter.in i{transform:scaleX(1)}
+.panel:not([hidden]){animation:panel .35s ease-out}
+@keyframes panel{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.b,.card,.stat{transition:border-color .25s,transform .25s}
+.b:hover{border-color:var(--field);transform:translateY(-3px)}
+.btn-p{transition:transform .15s,filter .15s}
+.btn-p:hover{filter:brightness(1.07);transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.js .shot img,.js .kimg img{transform:none}.js .track i.on{background:var(--cu);border-color:var(--cu)}.js .meter i{transform:none}.phone,.hero-grid>div:last-child::before{animation:none}#progress{display:none}}
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<div class="bar">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span>ערן רגב<small>שגרה שנשארת</small></span></a>
+    <nav aria-label="ראשי"><a href="#fit">למי זה מתאים</a><a href="#how">איך זה עובד</a><a href="#plan">מחיר</a><a href="#faq">שאלות</a></nav>
+    <a class="btn btn-p btn-sm" href="#contact">לתיאום שיחה</a>
+  </div>
+</div>
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i></i>גיל 60+ · אימוני כוח אישיים · <span class="phx">יקנעם והסביבה</span></span>
+      <h1>כוח, יציבות ותנועה. <em>אימון אישי לגיל 60+.</em></h1>
+      <p class="lead">אימוני כוח אחד על אחד, אצלכם בבית, עם משקולות ועם תוכנית שמתקדמת משבוע לשבוע. לבני ובנות 60 ומעלה שרוצים להישאר חזקים, יציבים ובתנועה.</p>
+      <div class="cta">
+        <a class="btn btn-p" href="#contact">לתיאום שיחת היכרות</a>
+        <a class="btn btn-s" href="#plan">מחיר ותנאים</a>
+      </div>
+      <p class="micro">שיחת טלפון של כמה דקות, איתי. בלי שום התחייבות.</p>
+    </div>
+    <div>
+      <div class="phone" role="img" aria-label="הדמיה של תוכנית שבועית">
+        <div class="screen">
+          <div class="notch"></div>
+          <div class="s-head"><b>השבוע שלך</b><span>שבוע 3 מתוך 10</span></div>
+          <div class="week">
+            <div><span class="dot on">א</span></div><div><span class="dot">ב</span></div><div><span class="dot on">ג</span></div><div><span class="dot now">ד</span></div><div><span class="dot">ה</span></div><div><span class="dot">ו</span></div><div><span class="dot">ש</span></div>
+          </div>
+          <div class="tile">
+            <small>היום · כוח, יציבות, תנועה</small>
+            <div class="ex"><i class="ck on"></i>סקוואט עם משקולת<span>3 × 8</span></div>
+            <div class="ex"><i class="ck on"></i>נשיאת משקולות בהליכה<span>3 × 20 מ׳</span></div>
+            <div class="ex"><i class="ck"></i>פתיחת ירכיים<span>2 × 8</span></div>
+          </div>
+          <div class="tile"><small>המפגש הבא</small><b>יום ראשון, אצלכם בבית</b></div>
+          <div class="msg"><small>ערן</small>בפעם הבאה מעלים קצת משקל בסקוואט. איך היה השבוע?</div>
+        </div>
+      </div>
+      <p class="micro" style="text-align:center"><span class="demo">הדמיה</span> כך יכולה להיראות תוכנית שבועית. התרגילים והמספרים הם דוגמה, ומחכים לאישור של ערן.</p>
+    </div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>אחד על אחד</b><span>כל מפגש הוא רק שלכם</span></div>
+      <div class="stat"><b>10 שבועות</b><span>מפגש אישי פעם בשבוע</span></div>
+      <div class="stat"><b>אצלכם בבית</b><span>אני מביא את הציוד</span></div>
+    </div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <figure class="shot"><img src="img/carry.jpg" alt="אישה בשנות השישים הולכת במסדרון הבית עם משקולת בכל יד, מצולמת מאחור" loading="lazy" style="object-position:50% 22%"></figure>
+    <p class="ai">תמונה להמחשה, נוצרה בבינה מלאכותית.</p>
+  </div>
+</section>
+<section id="fit" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow"><i></i>למי זה מתאים</span>
+    <h2>גיל 60+: למי ואיך</h2>
+    <div class="two">
+      <div class="card"><h3>זה המסלול שלכם אם</h3><ul class="list"><li>אתם רוצים אימוני כוח אמיתיים, עם משקולות, ולא התעמלות קלה</li><li>חשוב לכם להישאר חזקים ועצמאים גם בעוד עשר ועשרים שנה</li><li>אתם רוצים ללמוד טכניקה נכונה, עם מישהו שעומד לידכם ומתקן</li><li>אתם מעדיפים להתאמן בבית, אחד על אחד, ולא בקבוצה</li></ul></div>
+      <div class="card"><h3>שלושה חלקים בכל אימון</h3><ul class="list"><li><strong>כוח:</strong> תרגילי הבסיס עם משקולות, סקוואט, הרמה מהרצפה, לחיצה וחתירה</li><li><strong>יציבות:</strong> עבודה על רגל אחת, נשיאת משקל ושינויי כיוון</li><li><strong>תנועה:</strong> טווחי תנועה בירכיים, בכתפיים ובגב</li><li>רושמים משקל וחזרות, ומוסיפים כשהטכניקה יציבה</li><li>מתחילים אחרי הצהרת בריאות, ולפי הצורך אחרי אישור מרופא</li></ul></div>
+    </div>
+    <p class="other">מחפשים משהו אחר? <a href="strength.html">אימוני כוח</a> · <a href="routine.html">לחזור לשגרה</a></p>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="promise">
+      <p><strong>למי הליווי לא מתאים:</strong> למי שמחפש תוצאה מהירה. אני מבין את הרצון הזה, אבל אני עובד בהדרגה, ובכוונה. הליווי גם לא מתאים למי שזקוק לטיפול רפואי, לשיקום או לטיפול נפשי. במצב כזה נכון לפנות קודם לרופא או למטפל.</p>
+    </div>
+  </div>
+</section>
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow"><i></i>איך זה עובד</span>
+    <h2>מה קורה בעשרת השבועות</h2>
+    <div class="bento">
+      <div class="b w3"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><h3>אימון כוח אישי פעם בשבוע</h3><p>אני מגיע אליכם הביתה עם משקולות וציוד, ביום ובשעה קבועים. בכל אימון שלושה חלקים: כוח עם משקולות, יציבות ותנועה. הכול בטכניקה נכונה, וברמה שמתאימה לכם.</p></div>
+      <div class="b w3"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><h3>תוכנית שמתקדמת איתכם</h3><p>בין המפגשים אתם מתאמנים פעם או פעמיים לבד. בכל שבוע מוסיפים מעט: עוד חזרה, או עוד קצת משקל. לכל תרגיל כתובים גם גרסה קלה יותר, והסבר מתי עוצרים.</p></div>
+      <div class="b w2"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><h3>הודעה ממני פעם בשבוע</h3><p>אני שואל איך הלך. אם לא הלך, מחליטים יחד איך חוזרים.</p></div>
+      <div class="b w2"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6M8 6v12M16 6v12M20 9v6M8 12h8"/></svg></span><h3>משקולות וציוד בהשאלה</h3><p>הם נשארים אצלכם עד סוף הליווי, ואין צורך לקנות שום דבר.</p></div>
+      <div class="b w2"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></span><h3>כמה דקות של שיחה בכל מפגש</h3><p>על הרגלים, ועל מה שעושים אחרי יום גרוע.</p></div>
+      <div class="b w4">
+        <h3>פספסתם יום? ממשיכים מחר.</h3>
+        <p>יהיה שבוע שבו לא תתאמנו בכלל. מדברים מראש על מה שעושים אז, כדי ששבוע אחד לא יהפוך לחודש.</p>
+        <div class="track" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="skip"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="skip"></i><i class="skip"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        <p class="micro"><span class="demo">הדמיה</span> 14 יום. יום שהתפספס נשאר ריק, ולא מסומן באדום.</p>
+      </div>
+      <div class="b w2"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4L19 6"/></svg></span><h3>מפגש סיום</h3><p>במפגש האחרון אתם מקבלים תוכנית שאפשר להמשיך איתה לבד. המטרה שלי היא שתמשיכו בלעדיי.</p></div>
+    </div>
+  </div>
+</section>
+<div class="band"><div class="wrap"><p>השינוי לא מגיע אליך.<br><span>הוא מגיע ממך.</span></p></div></div>
+<section id="plan">
+  <div class="wrap">
+    <span class="eyebrow"><i></i>הליווי</span>
+    <h2>תוכנית אחת, בלי אותיות קטנות</h2>
+    <div class="plan">
+      <div class="card hi">
+        <p class="mut" style="font-weight:700">ליווי אישי · 10 שבועות</p>
+        <div class="price">1,800 <small>ש"ח לכל התקופה</small></div>
+        <ul class="list">
+          <li>אימון כוח אישי פעם בשבוע, אצלכם בבית</li>
+          <li>תוכנית שמתקדמת משבוע לשבוע</li>
+          <li>משקולות וציוד בהשאלה, כלולים במחיר</li>
+          <li>משלמים רק אחרי שיחת ההיכרות, ורק אם החלטתם להצטרף</li>
+          <li>אחרי שני המפגשים הראשונים אפשר להפסיק ולקבל את כל הכסף בחזרה</li>
+        </ul>
+        <a class="btn btn-p" href="#contact">לתיאום שיחת היכרות</a>
+      </div>
+      <div class="card research">
+        <span class="eyebrow"><i></i>קראתי בשבילכם</span>
+        <p class="q">"בגיל 60 מספיקה הליכה."</p>
+        <p class="mut">מגיל 65, ארגון הבריאות העולמי ממליץ להוסיף לפחות 3 פעמים בשבוע פעילות שמשלבת שיווי משקל וכוח.</p>
+        <p class="micro">המקור: הנחיות ארגון הבריאות העולמי, 2020 (Bull ואחרים, British Journal of Sports Medicine). זו המלצה כללית, ולא תוכנית אישית.</p>
+      </div>
+    </div>
+    <div class="promise">
+      <p><strong>למה אני מתחייב:</strong> להגיע לכל מפגש שקבענו, ואם נאלצתי לבטל, להשלים אותו. לשאול בכל שבוע איך הלך, וללוות אתכם עד מפגש הסיום. אני לא מתחייב למספר קילוגרמים או לתוצאה בריאותית, כי אי אפשר להבטיח את זה ביושר.</p>
+      <p><strong>המטרה שלי:</strong> שבסוף עשרת השבועות תוכלו להמשיך בלעדיי. בעיניי, זו ההצלחה.</p>
+    </div>
+  </div>
+</section>
+<section id="about" style="padding-top:0">
+  <div class="wrap about">
+    <div class="ph">כאן הדיוקן של ערן<br>אור יום, חולצה רגילה</div>
+    <div>
+      <span class="eyebrow"><i></i>מי אני</span>
+      <h2 style="margin-bottom:18px">התחלתי מאוחר, ונשארתי</h2>
+      <p>אני ערן רגב, בן 46, מדריך כושר מוסמך. עד גיל 43 לא ניסיתי דיאטות. פשוט הזנחתי את עצמי.</p>
+      <p>בגיל 43 זה השתנה. התחלתי להתאמן ושיניתי את התזונה, לבד, וירדתי כמעט 30 קילו.</p>
+      <p>מה שחשוב בעיניי קרה אחר כך. בשנה וחצי הראשונות הקפדתי מאוד, ואז השתחררתי קצת, והמשקל לא חזר. אני שומר עליו כבר שלוש שנים. מה שהחזיק אותי, אני חושב, הוא שגרה שיכולתי לחיות איתה.</p>
+      <p>על זה בנוי הליווי: איך בונים שגרה כזאת בתוך חיים עמוסים, ומה עושים בשבוע שבו היא מתפרקת.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow"><i></i>שאלות</span>
+    <h2>מה ששואלים לפני שמתחילים</h2>
+    <div class="faq">
+      <details><summary>למה דווקא אתה?</summary><p>אני מדריך כושר מוסמך, והליווי הוא אחד על אחד בלבד, כך שכל אימון בנוי רק בשבילכם. התוכנית נקבעת לפי הרמה שלכם, ולא לפי הגיל. על הניסיון שלי אתם מוזמנים לשאול כל שאלה בשיחה, ואענה בכנות.</p></details>
+      <details><summary>אימוני כוח עם משקולות, גם בגיל 60 ו-70?</summary><p>כן. ההמלצה של ארגון הבריאות העולמי למבוגרים כוללת חיזוק של כל קבוצות השריר הגדולות לפחות יומיים בשבוע, ומגיל 65 גם פעילות שמשלבת שיווי משקל וכוח. נקודת ההתחלה נקבעת לפי הרמה שלכם, ולא לפי הגיל. מתחילים אחרי הצהרת בריאות, ולפי הצורך אחרי אישור מרופא.</p></details>
+      <details><summary>אף פעם לא הרמתי משקולות. זה מתאים לי?</summary><p>כן. מתחילים במשקל שמאפשר ללמוד את התנועה כמו שצריך, ומוסיפים בהדרגה. בשיחת ההיכרות אשאל מה עשיתם עד היום.</p></details>
+      <details><summary>אפשר לפנות בשביל אבא או אמא?</summary><p>כן. אפשר להשאיר פרטים בשבילם, בידיעתם. את שיחת ההיכרות אני מקיים איתם, וההחלטה אם להתחיל היא שלהם.</p></details>
+      <details><summary>איזה ציוד צריך?</summary><p>לא צריך לקנות כלום. אני מביא משקולות וציוד, והם נשארים אצלכם בהשאלה עד סוף הליווי.</p></details>
+      <details><summary>כמה זה עולה?</summary><p><strong>1,800 ש"ח</strong> לעשרת השבועות, כולל הציוד בהשאלה. משלמים רק אחרי שיחת ההיכרות, ורק אם החלטתם להצטרף.</p></details>
+      <details><summary>ואם זה לא מתאים לי?</summary><p>יש לכם שני מפגשים להחליט. אם אחריהם תרצו להפסיק, תקבלו את כל הכסף בחזרה.</p></details>
+      <details><summary>ואם אפספס שבוע?</summary><p>זה יקרה, ואני לוקח את זה בחשבון. מודיעים לי מראש, וקובעים מפגש חלופי. אם אני מבטל, המפגש תמיד מושלם. <span class="phx">תנאי ההשלמה ייקבעו בהסכם</span></p></details>
+      <details><summary>מתי זה מתחיל?</summary><p><span class="phx">תאריך פתיחה</span>. בשיחת ההיכרות נקבע יום ושעה קבועים שנוחים לשנינו.</p></details>
+      <details><summary>יש גם תזונה?</summary><p>לא. אין לי הסמכה לייעוץ תזונה, ולכן אני לא נותן אותו. אם תרצו ליווי תזונתי, כדאי לפנות לדיאטנית קלינית.</p></details>
+      <details><summary>יש לי כאבים או בעיה רפואית. אפשר להתחיל?</summary><p>לפני המפגש הראשון תמלאו הצהרת בריאות. אם סימנתם בה מצב רפואי או כאב, נתחיל רק אחרי אישור מרופא. אני מדריך כושר ולא מטפל, ולכן אני לא מאבחן כאב ולא מטפל בו. ואם אחשוב שלא נכון שאאמן אתכם, אומר לכם את זה.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="wrap contact">
+    <div>
+      <span class="eyebrow"><i></i>הצעד הראשון</span>
+      <h2>מתחילים בשיחת טלפון קצרה</h2>
+      <ol class="steps">
+        <li>משאירים שם וטלפון.</li>
+        <li>אני מתקשר אליכם בעצמי, תוך יומיים.</li>
+        <li>אני מקשיב למה שהביא אתכם, ואומר בכנות אם הליווי מתאים לכם.</li>
+      </ol>
+    </div>
+    <div>
+      <form id="lead">
+        <div class="row2">
+          <div><label for="name">שם (חובה)</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+          <div><label for="phone">טלפון (חובה)</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" dir="ltr" required></div>
+        </div>
+        <label for="age">טווח הגיל של מי שיתאמן (חובה)</label>
+        <select id="age" name="age" required><option value="">בחרו טווח גיל</option><option>60-64</option><option>65-69</option><option>70-79</option><option>80 ומעלה</option></select>
+        <fieldset><legend>מגדר (לא חובה)</legend>
+          <div class="radios">
+            <label><input type="radio" name="gender" value="אישה"> אישה</label>
+            <label><input type="radio" name="gender" value="גבר"> גבר</label>
+            <label><input type="radio" name="gender" value="אחר"> אחר</label>
+          </div>
+        </fieldset>
+        <label for="why">מה הביא אתכם לכאן? (לא חובה)</label>
+        <textarea id="why" name="why" aria-describedby="why-h"></textarea>
+        <p class="hint" id="why-h">גם משפט אחד יעזור לי להתכונן לשיחה. בבקשה, בלי מידע רפואי.</p>
+        <button class="btn btn-p" type="submit">שלחו, ואתקשר אליכם</button>
+        <p class="fine">השארת הפרטים היא בלי שום התחייבות. משלמים רק אם מחליטים להצטרף אחרי השיחה. אני משתמש בפרטים כדי לחזור אליכם, וגם כדי ללמוד, בלי שמות, מי פונה אליי. למחיקת הפרטים: <span class="phx">ערוץ פנייה</span>. <span class="phx">מדיניות פרטיות</span></p>
+      </form>
+      <div class="card" id="thanks" tabindex="-1" role="status" hidden>
+        <h3>תודה, קיבלתי את הפרטים</h3>
+        <p class="mut" style="margin-top:10px">אתקשר אליכם בעצמי תוך יומיים, לשיחה של כמה דקות. אשאל מה הביא אתכם, אספר איך הליווי בנוי, ונראה אם הוא מתאים לכם.</p>
+        <p class="fine">(הטופס עדיין לא פעיל, ושום פרט לא נשלח ולא נשמר.)</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>ערן רגב · שגרה שנשארת · מדריך כושר מוסמך · <span class="phx">יקנעם והסביבה</span></span><span><a href="index.html">לאתר</a></span></div></footer>
+<div class="dock"><a class="btn btn-p" href="#contact">לתיאום שיחת היכרות</a></div>
+<script>
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function pick(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>pick(t));t.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){const n=tabs[(i+(e.key==='ArrowLeft'?1:tabs.length-1))%tabs.length];pick(n);n.focus();}});});
+document.getElementById('lead').addEventListener('submit',function(e){e.preventDefault();this.hidden=true;const t=document.getElementById('thanks');t.hidden=false;t.focus();});
+</script>
+<script>
+(function(){
+  if(!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js');
+  var groups=document.querySelectorAll('main section');
+  groups.forEach(function(sec){
+    var items=sec.querySelectorAll('.eyebrow,h1,h2,.lead,.cta,.seg,.panel,.b,.card,.stat,.shot,.two>.card,.bl>div,.about>*,.empty,.metric,.promise,.faq details,.steps li,form,.track,.other');
+    var i=0;
+    items.forEach(function(el){ if(el.closest('.phone')||el.closest('.mini')) return; el.classList.add('rv'); el.style.setProperty('--d',Math.min(i++,6)*70+'ms'); });
+  });
+  document.querySelectorAll('.track i').forEach(function(el,n){el.style.setProperty('--n',n);});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  var bar=document.getElementById('progress');
+  function p(){var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?scrollY/h:0)+')';}
+  addEventListener('scroll',p,{passive:true});p();
+})();
+</script>
+</body>
+</html>
