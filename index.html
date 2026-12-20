@@ -205,6 +205,12 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--tx3);font-siz
 .kit .ph{aspect-ratio:16/10;border-radius:0;border:0;border-bottom:1px dashed #4A5057}
 .kit .in{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
 .kit ul{margin:0;padding:0;list-style:none}
+.grid4 ul{margin:4px 0 0;padding:0;list-style:none}
+.grid4 li{padding:8px 0;border-top:1px solid var(--line);color:var(--tx2);font-size:.98rem;line-height:1.5}
+.grid4 .b{gap:10px}
+.wlink{margin-top:auto;padding-top:10px;color:var(--cu);font-weight:700;text-decoration:underline;text-underline-offset:4px;align-self:flex-start}
+.wlink:hover{color:var(--tx)}
+.open{display:inline-block;align-self:flex-start;font-size:.82rem;font-weight:700;color:var(--tx);background:var(--s2);border:1px solid var(--field);border-radius:var(--pill);padding:3px 12px}
 .kit li{padding:8px 0;border-top:1px solid var(--line);color:var(--tx2);font-size:1rem}
 .topic{display:flex;flex-direction:column;gap:10px}
 .chip{align-self:flex-start;font-size:.78rem;font-weight:700;color:var(--tx);background:var(--s2);border:1px solid var(--line);border-radius:var(--pill);padding:3px 12px}
@@ -350,7 +356,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
           <div class="msg"><small>ערן</small>בפעם הבאה מעלים קצת משקל בסקוואט. איך היה השבוע?</div>
         </div>
       </div>
-      <p class="micro" style="text-align:center"><span class="demo">הדמיה</span> כך יכולה להיראות תוכנית שבועית. התרגילים והמספרים הם דוגמה, ומחכים לאישור של ערן.</p>
+      <p class="micro" style="text-align:center"><span class="demo">הדמיה</span> כך יכולה להיראות תוכנית שבועית. את התוכנית שלכם בונים לפי הרמה שלכם.</p>
     </div>
   </div>
 </section>
@@ -390,7 +396,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
           <div class="tile"><small>היום · אימון כוח</small><div class="ex"><i class="ck on"></i>סקוואט עם משקולת<span>3 × 8</span></div><div class="ex"><i class="ck on"></i>חתירה עם משקולת<span>3 × 10</span></div><div class="ex"><i class="ck"></i>לחיצת כתפיים<span>3 × 8</span></div></div>
           <div class="msg"><small>ערן</small>בפעם הבאה מעלים קצת משקל בסקוואט. איך היה השבוע?</div>
         </div>
-        <p class="micro" style="text-align:center"><span class="demo">הדמיה</span> התרגילים והמספרים הם דוגמה, ומחכים לאישור של ערן.</p>
+        <p class="micro" style="text-align:center"><span class="demo">הדמיה</span> דוגמה לתוכנית של שבוע אחד.</p>
       </div>
     </div>
     <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
@@ -409,7 +415,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
           <div class="tile"><small>היום · אימון קצר</small><div class="ex"><i class="ck on"></i>סקוואט<span>2 × 8</span></div><div class="ex"><i class="ck on"></i>שכיבות סמיכה בשיפוע<span>2 × 8</span></div><div class="ex"><i class="ck"></i>חתירה עם גומייה<span>2 × 10</span></div></div>
           <div class="msg"><small>ערן</small>איך היה השבוע? אם התפספס אימון, ממשיכים מהבא.</div>
         </div>
-        <p class="micro" style="text-align:center"><span class="demo">הדמיה</span> התרגילים והמספרים הם דוגמה, ומחכים לאישור של ערן.</p>
+        <p class="micro" style="text-align:center"><span class="demo">הדמיה</span> דוגמה לתוכנית של שבוע אחד.</p>
       </div>
     </div>
     <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3" hidden>
@@ -427,10 +433,10 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
       <div>
         <div class="mini" role="img" aria-label="הדמיה של תוכנית שבועית">
           <div class="s-head"><b>השבוע שלך</b><span>שבוע 3 מתוך 10</span></div>
-          <div class="tile"><small>היום · כוח, יציבות, תנועה</small><div class="ex"><i class="ck on"></i>סקוואט עם משקולת<span>3 × 8</span></div><div class="ex"><i class="ck on"></i>נשיאת משקולות בהליכה<span>3 × 20 מ׳</span></div><div class="ex"><i class="ck"></i>פתיחת ירכיים<span>2 × 8</span></div></div>
+          <div class="tile"><small>היום · כוח, יציבות, תנועה</small><div class="ex"><i class="ck on"></i>סקוואט עם משקולת<span>3 × 8</span></div><div class="ex"><i class="ck on"></i>נשיאת משקולות בהליכה<span>3 × 30 שנ׳</span></div><div class="ex"><i class="ck"></i>פתיחת ירכיים<span>2 × 8</span></div></div>
           <div class="msg"><small>ערן</small>בפעם הבאה מעלים קצת משקל בסקוואט. איך היה השבוע?</div>
         </div>
-        <p class="micro" style="text-align:center"><span class="demo">הדמיה</span> התרגילים והמספרים הם דוגמה, ומחכים לאישור של ערן.</p>
+        <p class="micro" style="text-align:center"><span class="demo">הדמיה</span> דוגמה לתוכנית של שבוע אחד.</p>
       </div>
     </div>
   </div>
@@ -464,10 +470,10 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
     <h2>איך אפשר להתאמן איתי</h2>
     <p class="lead" style="margin-top:14px">בכל אחת מהמסגרות יש מישהו שמחכה לכם. ובכולן המטרה אחת: שבסוף תמשיכו בלעדיי.</p>
     <div class="grid4">
-      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span class="soon">קיים היום</span><h3>ליווי אישי בבית</h3><p>אני מגיע אליכם הביתה עם הציוד, פעם בשבוע, למשך עשרה שבועות.</p></div>
-      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 19c.6-3 3-5 6-5s5.400 2 6 5M15.500 14.200c2.500.2 4.500 2 5 4.800"/></svg></span><span class="tag">עוד לא קיים</span><h3>קבוצות קטנות</h3><p>קבוצה קבועה ליד הבית, קטנה מספיק כדי שאכיר כל אחד ואחת.</p></div>
-      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M9 21h6M12 17v4"/></svg></span><span class="tag">עוד לא קיים</span><h3>ליווי בזום</h3><p>ליווי מכל מקום בארץ. הערכה מגיעה אליכם הביתה, ואנחנו נפגשים על המסך.</p></div>
-      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V8l8-4 8 4v12"/><path d="M9 20v-5h6v5M9 11h.01M15 11h.01"/></svg></span><span class="tag">עוד לא קיים</span><h3>ארגונים ומוסדות</h3><p>אימונים במתנ"סים, במועדוני גמלאים, בדיור מוגן ובמקומות עבודה.</p></div>
+      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span class="soon">קיים היום</span><h3>ליווי אישי בבית</h3><p>אני מגיע אליכם הביתה עם הציוד, פעם בשבוע, למשך עשרה שבועות.</p><ul><li>אימון כוח אחד על אחד, ברמה שלכם</li><li>תוכנית שבועית והודעה ממני בין המפגשים</li><li>ביקנעם והסביבה</li></ul><a class="wlink" href="#plan">למחיר ולפרטים</a></div>
+      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 19c.6-3 3-5 6-5s5.400 2 6 5M15.500 14.200c2.500.2 4.500 2 5 4.800"/></svg></span><span class="open">נפתח כשמתמלאת קבוצה</span><h3>קבוצות קטנות</h3><p>קבוצה קבועה ליד הבית, קטנה מספיק כדי שאכיר כל אחד ואחת.</p><ul><li>אותם אימוני כוח עם משקולות, וכל אחד עובד ברמה שלו</li><li>יום ושעה קבועים, ביקנעם והסביבה</li><li>קבוצה נפרדת לגיל 60+</li></ul><a class="wlink" href="#contact">להצטרף לרשימת ההמתנה</a></div>
+      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M9 21h6M12 17v4"/></svg></span><span class="open">נפתח לפי ביקוש</span><h3>ליווי בזום</h3><p>ליווי אישי מכל מקום בארץ, למי שגר רחוק מיקנעם.</p><ul><li>מפגש אישי על המסך פעם בשבוע, מול המצלמה, כדי שאראה את הטכניקה</li><li>אותה תוכנית שבועית ואותה הודעה ממני</li><li>מתאמנים עם הציוד שיש לכם בבית, או עם ציוד שאמליץ עליו</li></ul><a class="wlink" href="#contact">להשאיר פרטים</a></div>
+      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V8l8-4 8 4v12"/><path d="M9 20v-5h6v5M9 11h.01M15 11h.01"/></svg></span><span class="open">בתיאום אישי</span><h3>ארגונים ומוסדות</h3><p>אימונים במתנ"סים, במועדוני גמלאים, בדיור מוגן ובמקומות עבודה.</p><ul><li>סדרת מפגשים קבועה, או מפגש היכרות חד-פעמי</li><li>כוח, יציבות ותנועה, בהתאמה לקבוצה</li><li>אני מגיע עם הציוד</li></ul><a class="wlink" href="#contact">לתיאום שיחה</a></div>
     </div>
   </div>
 </section>
