@@ -322,6 +322,11 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 .btn-p{transition:transform .15s,filter .15s}
 .btn-p:hover{filter:brightness(1.07);transform:translateY(-1px)}
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.js .shot img,.js .kimg img{transform:none}.js .track i.on{background:var(--cu);border-color:var(--cu)}.js .meter i{transform:none}.phone,.hero-grid>div:last-child::before{animation:none}#progress{display:none}}
+.hero-shot{margin:0;aspect-ratio:4/5}
+.about-nums .stats{grid-template-columns:1fr;gap:12px}
+.about-nums .stat{padding:20px 24px}
+.other-ways{margin-top:28px;color:var(--tx2);font-size:1rem;max-width:820px}
+@media (max-width:860px){.hero-shot{aspect-ratio:16/10}}
 </style>
 </head>
 <body>
@@ -330,7 +335,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 <div class="bar">
   <div class="wrap">
     <a class="logo" href="#top"><i class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><circle cx="12" cy="3.500" r="2.200"/><circle cx="18" cy="6" r="2.200"/><circle cx="20.500" cy="12" r="2.200"/><circle cx="12" cy="20.500" r="2.200"/><circle cx="6" cy="18" r="2.200"/><circle cx="3.500" cy="12" r="2.200"/><circle cx="6" cy="6" r="2.200"/></g><circle cx="18" cy="18" r="1.600" fill="none" stroke="currentColor" stroke-width="1.200"/></svg></i><span>ערן רגב<small>שגרה שנשארת</small></span></a>
-    <nav aria-label="ראשי"><a href="#start">מאיפה מתחילים</a><a href="#how">איך זה עובד</a><a href="#ways">מסגרות</a><a href="#kits">תוכניות</a><a href="#learn">ידע</a><a href="#about">עליי</a></nav>
+    <nav aria-label="ראשי"><a href="#start">מאיפה מתחילים</a><a href="#how">איך זה עובד</a><a href="#about">עליי</a><a href="#plan">מחיר</a><a href="#faq">שאלות</a></nav>
     <a class="btn btn-p btn-sm" href="#contact">לתיאום שיחה</a>
   </div>
 </div>
@@ -338,45 +343,19 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow"><i></i>אימון אישי בבית · גיל 40 ומעלה</span>
+      <span class="eyebrow"><i></i>אימון אישי בבית · גיל 40 ומעלה · יקנעם והסביבה</span>
       <h1>שגרה קצרה שנכנסת לחיים שלך, <em>ונשארת.</em></h1>
       <p class="lead">אימוני כוח אישיים אצלכם בבית, עם משקולות ועם תוכנית שמתקדמת איתכם. ולצד הכוח, עובדים גם על ההרגלים ועל הראש, כדי שזה יחזיק.</p>
       <div class="cta">
         <a class="btn btn-p" href="#contact">לתיאום שיחת היכרות</a>
-        <a class="btn btn-s" href="#how">איך זה עובד</a>
+        <a class="btn btn-s" href="#plan">מחיר ותנאים</a>
       </div>
-      <p class="micro">שיחת טלפון של כמה דקות, איתי. בלי שום התחייבות.</p>
+      <p class="micro">עשרה שבועות, 1,800 ש"ח. מתחילים בשיחת טלפון של כמה דקות, איתי. בלי שום התחייבות.</p>
     </div>
     <div>
-      <div class="phone" role="img" aria-label="הדמיה של תוכנית שבועית">
-        <div class="screen">
-          <div class="notch"></div>
-          <div class="s-head"><b>השבוע שלך</b><span>שבוע 3 מתוך 10</span></div>
-          <div class="week">
-            <div><span class="dot on">א</span></div><div><span class="dot">ב</span></div><div><span class="dot on">ג</span></div><div><span class="dot now">ד</span></div><div><span class="dot">ה</span></div><div><span class="dot">ו</span></div><div><span class="dot">ש</span></div>
-          </div>
-          <div class="tile">
-            <small>היום · אימון כוח</small>
-            <div class="ex"><i class="ck on"></i>סקוואט עם משקולת<span>3 × 8</span></div>
-            <div class="ex"><i class="ck on"></i>חתירה עם משקולת<span>3 × 10</span></div>
-            <div class="ex"><i class="ck"></i>לחיצת כתפיים<span>3 × 8</span></div>
-          </div>
-          <div class="tile"><small>המפגש הבא</small><b>יום ראשון, אצלך בבית</b></div>
-          <div class="msg"><small>ערן</small>בפעם הבאה מעלים קצת משקל בסקוואט. איך היה השבוע?</div>
-        </div>
-      </div>
-      <p class="micro" style="text-align:center"><span class="demo">בפיתוח</span> אפליקציית מעקב התקדמות אישית, עם תוכנית אימונים שנבנית ומותאמת לכם.</p>
+      <figure class="shot hero-shot"><img src="img/session.jpg" alt="אימון אישי בבית: הרמת משקולת מהרצפה, והמאמן עומד ליד ומכוון" style="object-position:50% 55%"></figure>
+      <p class="ai">תמונה להמחשה, נוצרה בבינה מלאכותית.</p>
     </div>
-  </div>
-</section>
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="stats">
-      <div class="stat"><b>3 שנים</b><span>שהמשקל נשמר</span></div>
-      <div class="stat"><b>כמעט 30</b><span>קילו שירדתי, לבד</span></div>
-      <div class="stat"><b>43</b><span>הגיל שבו התחלתי</span></div>
-    </div>
-    <p class="note">זה הסיפור שלי. אני לא מבטיח לאף אחד תוצאה דומה.</p>
   </div>
 </section>
 <section id="start" style="padding-top:0">
@@ -454,8 +433,6 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
   <div class="wrap">
     <span class="eyebrow"><i></i>איך זה עובד</span>
     <h2>מה קורה בעשרת השבועות</h2>
-    <figure class="shot"><img src="img/session.jpg" alt="אימון אישי בבית: הרמת משקולת מהרצפה, והמאמן עומד ליד ומכוון" loading="lazy" style="object-position:50% 55%"></figure>
-    <p class="ai">תמונה להמחשה, נוצרה בבינה מלאכותית.</p>
     <div class="bento">
       <div class="b w3"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><h3>אימון כוח אישי פעם בשבוע</h3><p>אני מגיע אליכם הביתה עם משקולות וציוד, ביום ובשעה קבועים. עובדים על תרגילי הבסיס: סקוואט, הרמה מהרצפה, לחיצה וחתירה. בטכניקה נכונה, וברמה שמתאימה לכם.</p></div>
       <div class="b w3"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><h3>תוכנית שמתקדמת איתכם</h3><p>בין המפגשים אתם מתאמנים פעם או פעמיים לבד. בכל שבוע מוסיפים מעט: עוד חזרה, או עוד קצת משקל. לכל תרגיל יש גם גרסה קלה יותר, והסבר מתי עוצרים.</p></div>
@@ -473,68 +450,14 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
   </div>
 </section>
 <div class="band"><div class="wrap"><p>השינוי לא מגיע אליך.<br><span>הוא מגיע ממך.</span></p></div></div>
-<section id="ways">
-  <div class="wrap">
-    <span class="eyebrow"><i></i>מסגרות</span>
-    <h2>איך אפשר להתאמן איתי</h2>
-    <p class="lead" style="margin-top:14px">בכל אחת מהמסגרות יש מישהו שמחכה לכם. ובכולן המטרה אחת: שבסוף תמשיכו בלעדיי.</p>
-    <div class="grid4">
-      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span class="soon">קיים היום</span><h3>ליווי אישי בבית</h3><p>אני מגיע אליכם הביתה עם הציוד, פעם בשבוע, למשך עשרה שבועות.</p><ul><li>אימון כוח אחד על אחד, ברמה שלכם</li><li>תוכנית שבועית והודעה ממני בין המפגשים</li><li>ביקנעם ובסביבה</li></ul><a class="wlink" href="#plan">למחיר ולפרטים</a></div>
-      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 19c.6-3 3-5 6-5s5.400 2 6 5M15.500 14.200c2.500.2 4.500 2 5 4.800"/></svg></span><span class="open">ייפתח כשתתמלא קבוצה</span><h3>קבוצות קטנות</h3><p>קבוצה קבועה ליד הבית, קטנה מספיק כדי שאכיר כל אחד ואחת.</p><ul><li>אותם אימוני כוח עם משקולות, וכל אחד ואחת עובדים ברמה שלהם</li><li>יום ושעה קבועים, ביקנעם ובסביבה</li><li>קבוצה נפרדת לגיל 60+</li></ul><a class="wlink" href="#contact">להצטרף לרשימת ההמתנה</a></div>
-      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M9 21h6M12 17v4"/></svg></span><span class="open">ייפתח לפי ביקוש</span><h3>ליווי בזום</h3><p>ליווי אישי מכל מקום בארץ, למי שגר רחוק מיקנעם.</p><ul><li>מפגש אישי בווידאו פעם בשבוע, כדי שאראה את הטכניקה שלכם</li><li>אותה תוכנית שבועית ואותה הודעה ממני</li><li>מתאמנים עם הציוד שיש לכם בבית, או עם ציוד שאמליץ עליו</li></ul><a class="wlink" href="#contact">להשאיר פרטים</a></div>
-      <div class="b"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V8l8-4 8 4v12"/><path d="M9 20v-5h6v5M9 11h.01M15 11h.01"/></svg></span><span class="open">בתיאום אישי</span><h3>ארגונים ומוסדות</h3><p>אימונים במתנ"סים, במועדוני גמלאים, בדיור מוגן ובמקומות עבודה.</p><ul><li>סדרת מפגשים קבועה, או מפגש היכרות חד-פעמי</li><li>כוח, יציבות ותנועה, בהתאמה לקבוצה</li><li>אני מגיע עם הציוד</li></ul><a class="wlink" href="#contact">לתיאום שיחה</a></div>
-    </div>
-  </div>
-</section>
-
-<section id="kits" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow"><i></i>תוכניות לבית</span>
-    <h2>תוכנית שיודעים מה לעשות איתה</h2>
-    <p class="lead" style="margin-top:14px">אולי גם אצלכם יש גומייה שנקנתה ונשארה במגירה. לדעתי, הבעיה היא בדרך כלל לא בציוד, אלא בכך שלא ברור מה עושים איתו. לכן אני בונה תוכניות לאימון עצמאי בבית: מה לעשות, צעד אחרי צעד, ורשימת קנייה קצרה של הציוד שבאמת צריך. את הציוד קונים בעצמכם, איפה שנוח לכם.</p>
-    <div class="grid3">
-      <div class="b kit"><div class="kimg"><img src="img/kit.jpg" alt="משקולות, גומיות התנגדות ומחברת רישום על רצפת עץ" loading="lazy"></div><div class="in"><span class="tag">גרסה ראשונה, עוד לא למכירה</span><h3>תוכנית כוח</h3><p>למי שרוצה להתחזק בבית, בלי לנחש מה לעשות.</p><ul><li>תוכנית כוח לעשרה שבועות, בשלוש רמות</li><li>דף רישום של משקל וחזרות, כדי לדעת מתי להוסיף</li><li><b>רשימת קנייה:</b> זוג משקולות יד מתכווננות עד 20 ק"ג כל אחת, וסט גומיות התנגדות עם ידיות ועיגון לדלת</li></ul><p class="mut" style="font-size:.95rem">מחיר: ייקבע</p></div></div>
-      <div class="b kit"><div class="kimg"><img src="img/corner.jpg" alt="פינת אימון בבית: משקולות, מזרן ונעלי ספורט ליד הספה" loading="lazy"></div><div class="in"><span class="tag">גרסה ראשונה, עוד לא למכירה</span><h3>תוכנית התחלה</h3><p>למי שלא התאמן שנים ורוצה נקודת התחלה.</p><ul><li>שלושה אימונים קצרים למתחילים, עם גרסה קלה לכל תרגיל</li><li>דף מעקב של 14 יום</li><li><b>רשימת קנייה:</b> סט משקולות יד עם דסקיות, 20 ק"ג בסך הכול, וסט גומיות התנגדות עם ידיות</li></ul><p class="mut" style="font-size:.95rem">מחיר: ייקבע</p></div></div>
-      <div class="b kit"><div class="kimg"><img src="img/hands.jpg" alt="ידיים אוחזות במשקולת על רצפת הסלון" loading="lazy"></div><div class="in"><span class="tag">גרסה ראשונה, עוד לא למכירה</span><h3>תוכנית 60+</h3><p>לגיל 60+, למי שרוצה להתחזק בבית.</p><ul><li>סדרת אימונים בשלושה חלקים: כוח, יציבות ותנועה</li><li>לכל תרגיל גרסה קלה יותר וגרסה מתקדמת יותר</li><li><b>רשימת קנייה:</b> שני זוגות משקולות יד במשקל קבוע: זוג קל וזוג בינוני, וסט גומיות התנגדות עם ידיות</li></ul><p class="mut" style="font-size:.95rem">מחיר: ייקבע</p></div></div>
-    </div>
-    <p class="micro">התמונות להמחשה, ונוצרו בבינה מלאכותית. זו גרסה ראשונה של התוכניות, והן עוד לא למכירה. התוכן ורשימות הקנייה ייקבעו סופית לפי הניסיון עם המתאמנים הראשונים: מה שהם ישתמשו בו בבית בפועל. אני לא מוכר ציוד, ולא מקבל עמלה מחנויות. התוכניות אינן תחליף לייעוץ רפואי. אם יש בעיה רפואית או כאב, מתייעצים עם רופא לפני שמתחילים.</p>
-  </div>
-</section>
-
-<section id="learn" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow"><i></i>ידע</span>
-    <h2>סרטונים ומאמרים</h2>
-    <p class="lead" style="margin-top:14px">אני משתדל להפריד בין מה שידוע, מה שעדיין לא ידוע, ומה שפשוט עבד אצלי.</p>
-    <div class="grid3">
-      <div class="b topic"><span class="chip">קראתי בשבילכם</span><h3>"10,000 צעדים ביום": מה נמצא בפועל</h3></div>
-      <div class="b topic"><span class="chip">כוח</span><h3>איך מתחילים עם משקולות בלי לפחד</h3></div>
-      <div class="b topic"><span class="chip">קראתי בשבילכם</span><h3>"בגיל הזה כבר מאוחר": מה נמצא על אימון כוח בגיל 75 ומעלה</h3></div>
-      <div class="b topic"><span class="chip">להחזיק</span><h3>מה עושים אחרי שבוע שלא הלך</h3></div>
-      <div class="b topic"><span class="chip">הראש</span><h3>אחריות בלי האשמה</h3></div>
-      <div class="b topic"><span class="chip">אמון</span><h3>מה לשאול לפני שמשלמים על ליווי</h3></div>
-    </div>
-    <p class="micro"><span class="tag">התוכן עוד לא קיים</span> אלה נושאים מתוך דף המסרים ומאגר המחקרים.</p>
-  </div>
-</section>
-
-<section id="beliefs" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow"><i></i>במה אני מאמין</span>
-    <h2>חמישה דברים שאני עומד מאחוריהם</h2>
-    <div class="bl">
-      <div><span>1</span><div><b>השינוי לא מגיע אליך. הוא מגיע ממך.</b><p>אני לא יכול לעשות את השינוי בשבילכם. אני יכול לעזור לכם לבנות תנאים שבהם תצליחו להחזיק אותו.</p></div></div>
-      <div><span>2</span><div><b>מעט שמחזיק שווה יותר מהרבה שנשבר.</b><p>אני מתחיל איתכם ברמה שמתאימה לכם, ומוסיף רק כשזה יושב טוב.</p></div></div>
-      <div><span>3</span><div><b>נפילה היא חלק מהדרך, לא הסוף שלה.</b><p>יהיה שבוע רע. מדברים עליו מראש, וממשיכים למחרת.</p></div></div>
-      <div><span>4</span><div><b>ההצלחה שלי היא שתמשיכו בלעדיי.</b><p>אני רוצה שתהיו עצמאיים, ולא תלויים בי.</p></div></div>
-      <div><span>5</span><div><b>אומרים רק מה שיודעים.</b><p>אני לא מבטיח תוצאות. מה שידוע אני אומר עם מקור, ואני אומר גם מה לא ידוע.</p></div></div>
-    </div>
-  </div>
-</section>
-
 <section id="about" style="padding-top:0">
   <div class="wrap about">
-    <div class="ph">כאן הדיוקן של ערן<br>אור יום, חולצה רגילה</div>
+    <div class="about-nums"><div class="stats">
+      <div class="stat"><b>3 שנים</b><span>שהמשקל נשמר</span></div>
+      <div class="stat"><b>כמעט 30</b><span>קילו שירדתי, לבד</span></div>
+      <div class="stat"><b>43</b><span>הגיל שבו התחלתי</span></div>
+    </div>
+    <p class="note">זה הסיפור שלי. אני לא מבטיח לאף אחד תוצאה דומה.</p></div>
     <div>
       <span class="eyebrow"><i></i>עליי</span>
       <h2 style="margin-bottom:18px">התחלתי מאוחר, ונשארתי</h2>
@@ -546,19 +469,6 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
   </div>
 </section>
 
-<section id="results" style="padding-top:0">
-  <div class="wrap">
-    <span class="eyebrow"><i></i>תוצאות</span>
-    <h2>נמדוד התמדה, לא קילוגרמים</h2>
-    <p class="lead" style="margin-top:14px">קל להראות תמונה של לפני ואחרי. קשה יותר להראות מי עדיין מתאמן חצי שנה אחרי שהתחיל. זה המספר שאני מתכוון למדוד ולפרסם.</p>
-    <div class="grid3">
-      <div class="empty"><span class="tag">ריק עד שיהיו מתאמנים</span>מקום לסיפור של מתאמנת, במילים שלה.</div>
-      <div class="empty"><span class="tag">ריק עד שיהיו מתאמנים</span>מקום לסיפור של מתאמן, במילים שלו.</div>
-      <div class="empty"><span class="tag">ריק עד שיהיו מתאמנים</span>מקום לסיפור של מתאמנת בת 60+.</div>
-    </div>
-    <div class="metric"><b>__%</b><p><strong>מהמתאמנים עדיין מתאמנים חצי שנה אחרי שהתחילו.</strong> <span class="tag">יימדד, לא יומצא</span></p></div>
-  </div>
-</section>
 <section id="plan" style="padding-top:0">
   <div class="wrap">
     <span class="eyebrow"><i></i>הליווי</span>
@@ -577,14 +487,30 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
         <a class="btn btn-p" href="#contact">לתיאום שיחת היכרות</a>
         <p class="micro" style="margin-top:14px"><span class="tag">בפיתוח</span> ואחרי עשרת השבועות: מי שרוצה להמשיך איתי יוכל להישאר במנוי חודשי לאפליקציית המעקב. זו בחירה, ולא תנאי. המחיר החודשי ייקבע.</p>
       </div>
-      <div class="card research">
-        <span class="eyebrow"><i></i>קראתי בשבילכם</span>
-        <p class="q">"10,000 צעדים ביום."</p>
-        <p class="mut">לא חייבים 10,000 צעדים. אצל בני 60 ומעלה הקשר התייצב בערך ב-6,000 עד 8,000 צעדים ביום, וכל עלייה מרמה נמוכה נקשרה לסיכון נמוך יותר.</p>
-        <div class="meter" aria-hidden="true"><i></i></div>
-        <div class="scale" aria-hidden="true"><span>0</span><span>5,000</span><span>10,000</span></div>
-        <p class="micro">זה קשר, לא הוכחה. המקור: ניתוח של 15 מחקרים, Paluch ואחרים, Lancet Public Health, 2022. <span class="demo">הגרף להמחשה</span></p>
+      <div class="card">
+        <span class="eyebrow"><i></i>ההתחייבות שלי</span>
+        <p class="mut" style="margin-top:16px">להגיע לכל מפגש שקבענו, ואם איאלץ לבטל, להשלים אותו. לשאול בכל שבוע איך הלך, וללוות אתכם עד מפגש הסיום. אני לא מתחייב למספר קילוגרמים או לתוצאה בריאותית, כי אי אפשר להבטיח את זה ביושר.</p>
+        <h3 style="margin-top:22px">אני מודד התמדה, לא קילוגרמים</h3>
+        <p class="mut" style="margin-top:8px">קל להראות תמונה של לפני ואחרי. קשה יותר להראות מי עדיין מתאמן חצי שנה אחרי שהתחיל. זה המספר שאני מתכוון למדוד ולפרסם.</p>
       </div>
+    </div>
+    <div class="promise">
+      <p><strong>למי הליווי לא מתאים:</strong> למי שמחפש תוצאה מהירה. אני מבין את הרצון הזה, אבל אני עובד בהדרגה, ובכוונה. הליווי גם לא מתאים למי שזקוק לטיפול רפואי, לשיקום או לטיפול נפשי. במצב כזה נכון לפנות קודם לרופא או למטפל.</p>
+    </div>
+  </div>
+</section>
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow"><i></i>שאלות</span>
+    <h2>מה ששואלים לפני שמתחילים</h2>
+    <div class="faq">
+      <details><summary>למה דווקא אתה?</summary><p>אני מדריך כושר מוסמך, והליווי הוא אחד על אחד בלבד, כך שכל אימון בנוי רק בשבילכם. התחלתי להתאמן בעצמי בגיל 43. על הניסיון שלי אתם מוזמנים לשאול כל שאלה בשיחה, ואענה בכנות.</p></details>
+      <details><summary>איזה ציוד צריך?</summary><p>לא צריך לקנות כלום. אני מביא משקולות וציוד, והם נשארים אצלכם בהשאלה עד סוף הליווי.</p></details>
+      <details><summary>ואם זה לא מתאים לי?</summary><p>יש לכם שני מפגשים להחליט. אם אחריהם תרצו להפסיק, תקבלו את כל הכסף בחזרה.</p></details>
+      <details><summary>ואם אפספס שבוע?</summary><p>זה יקרה, ואני לוקח את זה בחשבון. מודיעים לי מראש, וקובעים מפגש חלופי. אם אני מבטל, אני משלים את המפגש. תמיד. <span class="tag">תנאי ההשלמה ייקבעו בהסכם</span></p></details>
+      <details><summary>ומה אחרי עשרת השבועות?</summary><p>אתם יודעים להתאמן לבד, וזו המטרה. מי שרוצה להמשיך איתי יוכל להישאר במנוי חודשי לאפליקציית המעקב: התוכנית ממשיכה להתעדכן, ואני ממשיך לעקוב אחרי ההתקדמות. זו בחירה, ולא תנאי. <span class="tag">האפליקציה בפיתוח, והמחיר החודשי ייקבע</span></p></details>
+      <details><summary>יש גם תזונה?</summary><p>לא. אין לי הסמכה לייעוץ תזונה, ולכן אני לא נותן אותו. אם תרצו ליווי תזונתי, כדאי לפנות לדיאטנית קלינית.</p></details>
+      <details><summary>יש לי כאבים או בעיה רפואית. אפשר להתחיל?</summary><p>לפני המפגש הראשון תמלאו הצהרת בריאות. אם סימנתם בה מצב רפואי או כאב, נתחיל רק אחרי אישור מרופא. אני מדריך כושר ולא מטפל, ולכן אני לא מאבחן כאב ולא מטפל בו. ואם אחשוב שלא נכון שאאמן אתכם, אומר לכם את זה.</p></details>
     </div>
   </div>
 </section>
@@ -606,6 +532,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
       <p class="fine">השיחה היא בלי שום התחייבות. אשתמש בפרטים כדי לחזור אליכם לשיחת ההיכרות. <span class="tag">מדיניות פרטיות</span></p>
     </form>
   </div>
+  <div class="wrap"><p class="other-ways">גרים רחוק מיקנעם, מעדיפים קבוצה קטנה, או פונים בשם ארגון? ליווי בזום, קבוצות קטנות וליווי לארגונים ייפתחו לפי ביקוש. השאירו פרטים, וספרו לי על כך בשיחה.</p></div>
 </section>
 </main>
 <footer><div class="wrap"><span>ערן רגב · שגרה שנשארת · מדריך כושר מוסמך</span><span><a href="strength.html">אימוני כוח</a> · <a href="routine.html">לחזור לשגרה</a> · <a href="sixty-plus.html">גיל 60+</a></span></div></footer>
