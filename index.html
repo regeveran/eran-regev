@@ -269,6 +269,14 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 .track i.on,.dot.on,.ck.on,.dot.now{border-color:var(--cu)}
 .ph,.empty{border-color:var(--field)}
 .logo small{font-size:.8rem;letter-spacing:.02em}
+.logo{gap:12px}
+.logo .mark{width:42px;height:42px;border-radius:13px;background:var(--cu);color:var(--on-cu);display:grid;place-items:center;flex:none}
+.logo .mark svg{width:24px;height:24px}
+.logo>span{font-size:1.5rem;font-weight:800;letter-spacing:-.01em}
+.logo small{font-size:.86rem;font-weight:700;color:var(--cu);letter-spacing:.02em;margin-top:5px}
+.bar .wrap{height:76px}
+@media (max-width:560px){.logo .mark{width:38px;height:38px;border-radius:12px}.logo>span{font-size:1.3rem}.logo small{font-size:.82rem}}
+
 .tag,.demo,.chip,.soon{font-size:.82rem}
 .scale,.week div{font-size:.82rem}
 .micro,.note,.hint,.fine,footer{font-size:.95rem}
@@ -321,7 +329,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 <a class="skip" href="#main">דילוג לתוכן</a>
 <div class="bar">
   <div class="wrap">
-    <a class="logo" href="#top"><span>ערן רגב<small>שגרה שנשארת</small></span></a>
+    <a class="logo" href="#top"><i class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M8.500 12h7M6 7.500v9M18 7.500v9M3 10v4M21 10v4"/></svg></i><span>ערן רגב<small>שגרה שנשארת</small></span></a>
     <nav aria-label="ראשי"><a href="#start">מאיפה מתחילים</a><a href="#how">איך זה עובד</a><a href="#ways">מסגרות</a><a href="#kits">תוכניות</a><a href="#learn">ידע</a><a href="#about">עליי</a></nav>
     <a class="btn btn-p btn-sm" href="#contact">לתיאום שיחה</a>
   </div>
