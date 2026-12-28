@@ -409,7 +409,7 @@ input:disabled{width:100%;background:#25282c;border-radius:12px;border:1px solid
 .appnow b{color:var(--lit)}
 .appfig{margin:0;justify-self:center;width:100%;max-width:372px}
 .appphone{border:1px solid #4b5057;border-radius:40px;background:#101214;padding:11px}
-.appscreen{background:var(--body);border-radius:30px;padding:20px 17px 18px;min-height:548px;display:flex;flex-direction:column}
+.appscreen{background:var(--body);border-radius:30px;padding:20px 17px 18px;min-height:640px;display:flex;flex-direction:column}
 .appscreen:focus{outline:none}
 .appbar{display:flex;gap:6px;margin-bottom:17px}
 .appbar i{flex:1;height:4px;border-radius:4px;background:#3c4147}
@@ -426,6 +426,16 @@ button.approw:hover{border-color:#6a7078}
 .appdot svg{width:15px;height:15px;opacity:0;fill:none;stroke:var(--on);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
 .approw[aria-pressed=true] .appdot{background:var(--accent);border-color:var(--accent)}
 .approw[aria-pressed=true] .appdot svg{opacity:1}
+.appex{background:var(--pane);border-radius:12px;margin-top:8px;padding-bottom:9px}
+.appex .approw{margin:0;min-height:48px;padding-bottom:6px}
+.appsets{display:flex;gap:7px;padding:0 12px}
+.appsets button{flex:1;text-align:center;min-height:44px;border:1px solid #5b6168;border-radius:10px;font-size:1rem;line-height:1.1;color:var(--soft)}
+.appsets button:hover{border-color:var(--accent)}
+.appsets button[aria-pressed=true]{background:#342c26;border-color:var(--accent);color:var(--lit);font-weight:640}
+.apphint{display:flex;align-items:center;gap:10px;min-height:50px;margin:4px 0 2px;color:var(--soft);font-size:1.04rem;line-height:1.3}
+.apphint.run{background:#2f2923;border:1px solid #6d563f;border-radius:12px;padding:2px 12px;color:var(--ink)}
+.apphint strong{font-size:1.5rem;font-variant-numeric:tabular-nums;color:var(--lit);margin-inline-start:auto}
+.apphint button{min-height:44px;padding:0 6px;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 .appq{font-size:1.1rem;font-weight:640;margin-top:15px}
 .apppick{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
 .apppick button{min-height:44px;padding:8px 14px;border:1px solid #5b6168;border-radius:999px;font-size:1.04rem;line-height:1.2;color:var(--ink)}
@@ -444,7 +454,7 @@ button.approw:hover{border-color:#6a7078}
 .appfig figcaption{color:var(--mut);font-size:1rem;line-height:1.4;text-align:center;margin-top:12px}
 @media(prefers-reduced-motion:no-preference){.appscreen:not(.still)>*{animation:appin .25s ease-out}@keyframes appin{from{opacity:0;transform:translateY(6px)}}}
 @media(max-width:960px){.appgrid{column-gap:5%}}
-@media(max-width:762px){.appgrid{grid-template-columns:1fr;grid-template-areas:"head" "phone" "text";grid-template-rows:none}.appfig{margin-top:24px}.appscreen{min-height:530px}}
+@media(max-width:762px){.appgrid{grid-template-columns:1fr;grid-template-areas:"head" "phone" "text";grid-template-rows:none}.appfig{margin-top:24px}.appscreen{min-height:632px}}
 </style><style>body:has(#meet[open]){overflow:hidden}
 #meet{color:var(--ink);border:1px solid #495057;background:var(--body);padding:0;border-radius:24px;width:min(580px,94vw);max-height:93vh;max-height:93dvh;max-width:none;overflow-y:auto;box-shadow:0 35px 100px #0007;scrollbar-width:thin;overscroll-behavior:contain}
 #meet::backdrop{background:#0b0d10dd;backdrop-filter:blur(5px)}
@@ -972,7 +982,7 @@ body[data-page="home"] .hero .intro,#qpromise,.demo-text .lead,.story p,.pathtex
 <h2 id="appHeading">נסו אימון אחד באפליקציה</h2>
 <p class="lead">סמנו מה עשיתם, ספרו איך היה, ותראו איך התוכנית משתנה בהתאם.</p></div>
 <div class="apptext"><ol class="appdo" id="appSteps">
-<li><h3>רואים מה מתרגלים היום</h3><p>התרגילים והחזרות שקבענו יחד, גם באימון שעושים לבד.</p></li>
+<li><h3>מתאמנים לפי התוכנית</h3><p>מסמנים כל סט בלחיצה, והטיימר סופר את המנוחה. ביום עמוס עוברים לאימון קצר.</p></li>
 <li><h3>מספרים איך הלך</h3><p>כמה לחיצות, גם אם הספקתם רק חלק או לא הספקתם בכלל.</p></li>
 <li><h3>אני מעדכן את התוכנית</h3><p>אני קורא את הדיווח ומשנה בעצמי את מה שצריך לקראת האימון הבא.</p></li>
 </ol>
@@ -1355,35 +1365,47 @@ body[data-page="strength"] #mainnav a[href="#strength"],body[data-page="routine"
  const tick='<i class="appdot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.500 4.500 4.500L19 7.500"/></svg></i>';
  const feels=[['easy','הרגיש קל'],['right','בדיוק'],['hard','היה קשה']];
  const whys=[['time','היום התארך'],['energy','לא נשאר כוח'],['unclear','משהו לא היה ברור']];
- let ex=[],st;
+ let ex=[],st,T=null,tid=0;
  const reps=e=>'<strong><bdi dir="ltr">'+e[1]+'</bdi>'+(e[2]?' '+e[2]:'')+'</strong>';
- const count=()=>st.done.filter(Boolean).length;
+ const act=()=>st.short?ex.slice(0,-1):ex;
+ const full=i=>st.sets[i].every(Boolean);
+ const total=()=>act().reduce((t,e,i)=>t+st.sets[i].length,0);
+ const count=()=>act().reduce((t,e,i)=>t+st.sets[i].filter(Boolean).length,0);
+ const clock=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
+ const left=()=>Math.max(0,Math.ceil((T.end-Date.now())/1000));
+ function stop(){clearInterval(tid);T=null}
+ function run(label,sec,then){stop();T={label,end:Date.now()+sec*1000,then};tid=setInterval(()=>{const n=left(),o=box.querySelector('.apphint strong');if(n&&o)o.textContent=clock(n);if(!n)finish()},250)}
+ function finish(){const f=T.then,had=box.contains(document.activeElement)&&document.activeElement.dataset.skip!==undefined;stop();if(f)f();box.classList.add('still');const a=document.activeElement.dataset||{},k=box.contains(document.activeElement)?Object.entries(a).map(([q,v])=>'[data-'+q+'="'+v+'"]').join(''):'';draw();if(had)box.focus({preventScroll:true});else if(k)box.querySelector(k)?.focus({preventScroll:true})}
+ function rest(){if(count()<total())run('מנוחה לפני הסט הבא',75)}
+ const hint=()=>T?'<div class="apphint run"><span>'+T.label+'</span><strong role="timer" dir="ltr">'+clock(left())+'</strong><button type="button" data-skip="1">'+(T.then?'סיימתי':'דילוג')+'</button></div>':'<p class="apphint">'+(st.short?'שני תרגילים, וגם זה אימון.':'לחצו על סט שסיימתם, או על התרגיל כולו.')+'</p>';
  const pick=(key,list)=>'<div class="apppick" role="group">'+list.map(([v,t])=>'<button type="button" data-pick="'+key+'" data-v="'+v+'" aria-pressed="'+(String(st[key])===String(v))+'">'+t+'</button>').join('')+'</div>';
  const row=(e,note)=>'<div class="approw'+(note?' upd':'')+'"><span>'+e[0]+(note?'<em>'+note+'</em>':'')+'</span>'+reps(e)+'</div>';
  function answer(){
-  const n=count(),all=n===ex.length;
+  const n=count(),all=n===total();
   if(!n){
    if(st.why==='unclear')return{msg:'טוב שכתבת. לא ממשיכים לבד עם משהו לא ברור. נעבור על התרגילים יחד כשניפגש.',when:'יום ראשון · המפגש שלנו',title:'מתחילים ממה שלא היה ברור',rows:ex.map((e,i)=>[e,i?'':'נתחיל מכאן'])};
    return{msg:st.why==='time'?'קורה. לא צריך לחכות לשבוע הבא. ננסה בשישי בבוקר, ונקצר את האימון.':'בסדר גמור. ננסה בשישי בבוקר, כשיש יותר כוח, ונקצר את האימון.',when:'יום שישי בבוקר · אימון עצמאי',title:'אימון קצר במקום היום',rows:ex.map((e,i)=>[e,i<ex.length-1?'':'נשאר למפגש שלנו'])};
   }
-  let msg=all?'סיימת את כל האימון. ':'הספקת '+n+' מתוך '+ex.length+', וגם זה אימון. ';
+  let msg=all?(st.short?'היה יום עמוס, ובכל זאת סיימת את האימון הקצר. ':'סיימת את כל האימון. '):'הספקת '+(n===1?'סט אחד':n+' סטים')+' מתוך '+total()+', וגם זה אימון. ';
   msg+={easy:'במפגש נבדוק יחד אם הגיע הזמן להתקדם.',right:'נישאר עם אותה תוכנית.',hard:'לא מוסיפים כלום בינתיים. במפגש נבדוק יחד מה הכביד.'}[st.feel];
   const f=st.focus===null||st.focus==='none'?-1:Number(st.focus);
   if(f>=0)msg+=' רשמתי לעצמי שנחזור על '+ex[f][0]+'.';
-  const lead=st.done.findIndex((d,i)=>d&&i!==f);
-  return{msg,when:'יום ראשון · המפגש שלנו',title:'התוכנית למפגש הבא',rows:ex.map((e,i)=>[e,i===f?'נחזור על זה יחד':!st.done[i]?'נשלים את זה יחד':st.feel==='easy'&&i===lead?'נבדוק אם להתקדם':''])};
+  const lead=ex.findIndex((e,i)=>full(i)&&i!==f);
+  return{msg,when:'יום ראשון · המפגש שלנו',title:'התוכנית למפגש הבא',rows:ex.map((e,i)=>[e,i===f?'נחזור על זה יחד':!full(i)?'נשלים את זה יחד':st.feel==='easy'&&i===lead?'נבדוק אם להתקדם':''])};
  }
  function draw(focus){
   const n=count(),bar='<div class="appbar" aria-hidden="true">'+[0,1,2].map(i=>'<i'+(i<=st.step?' class="on"':'')+'></i>').join('')+'</div>';
   steps.forEach((li,i)=>{li.classList.toggle('on',i===st.step);if(i===st.step)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current')});
   if(st.step===0){
-   box.innerHTML=bar+'<small>יום רביעי · אימון עצמאי</small><h3>'+st.title+'</h3><p class="sub">לחצו על כל תרגיל שסיימתם.</p><div>'+
-    ex.map((e,i)=>'<button type="button" class="approw" data-ex="'+i+'" aria-pressed="'+st.done[i]+'">'+tick+'<span>'+e[0]+'</span>'+reps(e)+'</button>').join('')+
-    '</div><div class="appfoot"><button type="button" class="btn'+(n?'':' quiet')+'" data-go="1">'+(n?'סיימתי '+n+' מתוך '+ex.length+', לדיווח':'לא הספקתי להתאמן היום')+'</button></div>';
+   box.innerHTML=bar+'<small>יום רביעי · אימון עצמאי</small><h3>'+(st.short?'אימון קצר ליום עמוס':st.title)+'</h3>'+hint()+'<div>'+
+    act().map((e,i)=>'<div class="appex"><button type="button" class="approw" data-ex="'+i+'" aria-pressed="'+full(i)+'">'+tick+'<span>'+e[0]+'</span>'+reps(e)+'</button><div class="appsets" role="group" aria-label="סטים: '+e[0]+'">'+
+     st.sets[i].map((d,k)=>'<button type="button" data-set="'+i+'-'+k+'" aria-pressed="'+d+'">סט '+(k+1)+'</button>').join('')+'</div></div>').join('')+
+    '</div><div class="appfoot">'+(n?'<button type="button" class="btn" data-go="1">'+(n===total()?'סיימתי הכול, לדיווח':'סיימתי להיום, לדיווח')+'</button>':
+     '<button type="button" class="btn quiet" data-short="1">'+(st.short?'חזרה לאימון המלא':'אין לי הרבה זמן היום')+'</button><button type="button" class="appback" data-go="1">לא הספקתי להתאמן בכלל</button>')+'</div>';
   }else if(st.step===1){
    const ready=n?st.feel:st.why;
    box.innerHTML=bar+'<small>דיווח קצר לערן</small><h3>'+(n?'איך היה האימון?':'מה קרה היום?')+'</h3>'+
-    (n?pick('feel',feels)+'<p class="appq">על מה נחזור במפגש?</p>'+pick('focus',[...ex.map((e,i)=>[i,e[0]]),['none','אין צורך']]):'<p class="sub">אין צורך להתנצל. זה עוזר לי לתכנן.</p>'+pick('why',whys))+
+    (n?pick('feel',feels)+'<p class="appq">על מה נחזור במפגש?</p>'+pick('focus',[...act().map((e,i)=>[i,e[0]]),['none','אין צורך']]):'<p class="sub">אין צורך להתנצל. זה עוזר לי לתכנן.</p>'+pick('why',whys))+
     '<div class="appfoot"><button type="button" class="btn" data-go="2"'+(ready?'':' disabled')+'>'+(ready?'לתשובה של ערן':'בחרו תשובה כדי להמשיך')+'</button><button type="button" class="appback" data-go="0">חזרה לאימון</button></div>';
   }else{
    const r=answer();
@@ -1393,16 +1415,22 @@ body[data-page="strength"] #mainnav a[href="#strength"],body[data-page="routine"
   if(focus)box.focus({preventScroll:true});
  }
  window.appReset=()=>{
-  const r=routes[pageKey];ex=r.ex;
-  st={step:0,title:r.sample,done:ex.map(()=>false),feel:null,focus:null,why:null};draw()
+  stop();const r=routes[pageKey];ex=r.ex;
+  st={step:0,title:r.sample,short:false,sets:ex.map(e=>Array(parseInt(e[1])).fill(false)),feel:null,focus:null,why:null};draw()
  };
  box.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   const d=b.dataset;
-  if('ex' in d){st.done[d.ex]=!st.done[d.ex];refresh('[data-ex="'+d.ex+'"]');return}
+  if('skip' in d){finish();return}
+  if('short' in d){st.short=!st.short;box.classList.add('still');draw(true);return}
+  if('ex' in d){stop();st.sets[d.ex].fill(!full(d.ex));refresh('[data-ex="'+d.ex+'"]');return}
+  if('set' in d){
+   const[i,k]=d.set.split('-').map(Number),e=ex[i],on=()=>{st.sets[i][k]=true;rest()};stop();
+   if(st.sets[i][k])st.sets[i][k]=false;else if(e[2])run('סט '+(k+1)+': הליכה',parseInt(e[1].split('×')[1]),on);else on();
+   refresh('[data-set="'+d.set+'"]');return}
   if('pick' in d){st[d.pick]=d.v;refresh('[data-pick="'+d.pick+'"][data-v="'+d.v+'"]');return}
   if('again' in d){appReset();box.focus({preventScroll:true});return}
-  if('go' in d){box.classList.remove('still');st.step=Number(d.go);draw(true)}
+  if('go' in d){stop();box.classList.remove('still');st.step=Number(d.go);draw(true)}
  });
  function refresh(sel){box.classList.add('still');draw();box.querySelector(sel).focus({preventScroll:true})}
  appReset();
